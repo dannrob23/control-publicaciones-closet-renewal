@@ -1,0 +1,20 @@
+# Entorno Python y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Secretos y configuración privada local
+.env
+.streamlit/secrets.toml
+gsheets_config.json
+
+# Exportaciones privadas y backups pesados de Facebook
+Facebook.htm
+Facebook_files/
+Closet_Renewal_Sistema.zip
+
+# Lotes temporales generados
+inventario/LOTE_RESUBIR_LIMPIO/
